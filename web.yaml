@@ -23,6 +23,8 @@ spec:
           labelSelector:
             matchLabels:
               app: web
+          matchLabelKeys:
+            - pod-template-hash
       containers:
         - name: nginx
           image: registry.assign.mabeza.300.ops:5000/web/nginx:1
